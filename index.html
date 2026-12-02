@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>nx</title>
+<style>
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+main{max-width:860px;margin:0 auto;padding:48px 24px}
+h1{font-size:2rem;margin:0 0 8px}
+.desc{color:#9da7b3;font-size:1.1rem;margin:0 0 8px}
+.forknote{background:#1c2129;border:1px solid #30363d;border-radius:8px;padding:10px 14px;color:#9da7b3;font-size:.9rem;margin:16px 0}
+.forknote a{color:#6ea8fe}
+article{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:24px 28px;margin-top:20px}
+article h1,article h2,article h3{margin-top:1.2em}
+article a{color:#6ea8fe}
+article img{max-width:100%}
+article pre{background:#0d1117;padding:12px;border-radius:8px;overflow-x:auto}
+article code{background:#1c2129;padding:2px 6px;border-radius:4px;font-size:.9em}
+article pre code{background:none;padding:0}
+footer{margin-top:28px;font-size:.95rem}
+footer a{color:#6ea8fe;text-decoration:none;border:1px solid #30363d;border-radius:8px;padding:10px 16px;display:inline-block}
+</style></head><body><main>
+<h1>nx</h1>
+<p class="desc">The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes</p>
+<div class="forknote">This is a fork of <a href="https://github.com/nrwl/nx">nrwl/nx</a>, kept for reference and contributions. It is not an original project.</div>
+<article><div align="center">
+  <p>
+    <themed-picture data-catalyst-inline="true"><picture>
+      <source media="(prefers-color-scheme: dark)" srcset="images/nx-logo-light.svg">
+      <img src="images/nx-logo.svg" alt="Nx Logo" width="140">
+    </picture></themed-picture>
+  </p>
+  <h1 align="center">Smart Monorepos · Fast Builds</h1>
+  <p>
+    <a href="https://www.npmjs.com/package/nx" rel="nofollow"><img src="https://camo.githubusercontent.com/ea4be7316a60880388747a5699f57851acee943519d441e9e2b94fd5a4624a0a/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f762f6e782e7376673f7374796c653d666f722d7468652d6261646765" alt="NPM Version" data-canonical-src="https://img.shields.io/npm/v/nx.svg?style=for-the-badge" style="max-width: 100%;"></a>
+    <a href="https://github.com/nrwl/nx"><img src="https://camo.githubusercontent.com/43637e506a06ced5b9f3d524393b82ce7db208d4cc31ea672d7871dc9e1e31a4/68747470733a2f2f696d672e736869656c64732e696f2f6769746875622f73746172732f6e72776c2f6e783f7374796c653d666f722d7468652d6261646765266c6f676f3d676974687562" alt="GitHub Stars" data-canonical-src="https://img.shields.io/github/stars/nrwl/nx?style=for-the-badge&amp;logo=github" style="max-width: 100%;"></a>
+    <a href=""><img src="https://camo.githubusercontent.com/2702cfbcf550614215f337e402f04cf065bf04d43c1a313a286e235045b35915/68747470733a2f2f696d672e736869656c64732e696f2f6e706d2f6c2f6e782e7376673f7374796c653d666f722d7468652d6261646765" alt="License" data-canonical-src="https://img.shields.io/npm/l/nx.svg?style=for-the-badge" style="max-width: 100%;"></a>
+    <a href="https://go.nx.dev/community" rel="nofollow"><img src="https://camo.githubusercontent.com/046386b4b0b5cdba73c2c0ddb2e5956279cbdff871a2b0393de83b9ddf147199/68747470733a2f2f696d672e736869656c64732e696f2f646973636f72642f313134333439373930313637353430313238363f6c6162656c3d646973636f7264267374796c653d666f722d7468652d6261646765" alt="Discord" data-canonical-src="https://img.shields.io/discord/1143497901675401286?label=discord&amp;style=for-the-badge" style="max-width: 100%;"></a>
+    <a href="https://x.com/nxdevtools" rel="nofollow"><img src="https://camo.githubusercontent.com/9bca9ae478354de692662a4012264d5f5a2ecb62afc71a17beaa65c766de25a6/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f406e78646576746f6f6c732d3535353f7374796c653d666f722d7468652d6261646765266c6f676f3d78" alt="X (Twitter)" data-canonical-src="https://img.shields.io/badge/@nxdevtools-555?style=for-the-badge&amp;logo=x" style="max-width: 100%;"></a>
+    <a href="https://nx.dev/nx-cloud" rel="nofollow"><img src="https://camo.githubusercontent.com/2506826250355ab447b5295092e3f205e08a7c52ff56cf76eafc4205d05fb203/68747470733a2f2f696d672e736869656c64732e696f2f656e64706f696e743f75726c3d687474707325334125324625324673746167696e672e6e782e6170702532466e782d636c6f75642532466261646765253246363264303133656130383532666530613264663734343338253246686f7572732d73617665642e6a736f6e267374796c653d666f722d7468652d6261646765" alt="Hours saved" data-canonical-src="https://img.shields.io/endpoint?url=https%3A%2F%2Fstaging.nx.app%2Fnx-cloud%2Fbadge%2F62d013ea0852fe0a2df74438%2Fhours-saved.json&amp;style=for-the-badge" style="max-width: 100%;"></a>
+    <a href="https://nx.dev/nx-cloud" rel="nofollow"><img src="https://camo.githubusercontent.com/d75f8acbef78a158eec5c4c878fda09716e85ce35f608d1715f5f48d31259374/68747470733a2f2f696d672e736869656c64732e696f2f656e64706f696e743f75726c3d687474707325334125324625324673746167696e672e6e782e6170702532466e782d636c6f7564253246626164676525324636326430313365613038353266653061326466373434333825324663616368652d6869742d726174652e6a736f6e267374796c653d666f722d7468652d6261646765" alt="Cache hit rate" data-canonical-src="https://img.shields.io/endpoint?url=https%3A%2F%2Fstaging.nx.app%2Fnx-cloud%2Fbadge%2F62d013ea0852fe0a2df74438%2Fcache-hit-rate.json&amp;style=for-the-badge" style="max-width: 100%;"></a>
+    <a href="https://nx.dev/nx-cloud" rel="nofollow"><img src="https://camo.githubusercontent.com/1e210aa1dfcb9a4e1f497bdfe9475d602562e16befb744eb0f9a4b22b6e7b809/68747470733a2f2f696d672e736869656c64732e696f2f656e64706f696e743f75726c3d687474707325334125324625324673746167696e672e6e782e6170702532466e782d636c6f7564253246626164676525324636326430313365613038353266653061326466373434333825324672656d6f74652d63616368652e6a736f6e267374796c653d666f722d7468652d6261646765" alt="Remote caching" data-canonical-src="https://img.shields.io/endpoint?url=https%3A%2F%2Fstaging.nx.app%2Fnx-cloud%2Fbadge%2F62d013ea0852fe0a2df74438%2Fremote-cache.json&amp;style=for-the-badge" style="max-width: 100%;"></a>
+    <a href="https://nx.dev/nx-cloud" rel="nofollow"><img src="https://camo.githubusercontent.com/1c2d93294ddc7cb37f525d302d993314088cb5d419508dce823e453d59391831/68747470733a2f2f696d672e736869656c64732e696f2f656e64706f696e743f75726c3d687474707325334125324625324673746167696e672e6e782e6170702532466e782d636c6f7564253246626164676525324636326430313365613038353266653061326466373434333825324673656c662d6865616c696e672e6a736f6e267374796c653d666f722d7468652d6261646765" alt="Self-healing CI" data-canonical-src="https://img.shields.io/endpoint?url=https%3A%2F%2Fstaging.nx.app%2Fnx-cloud%2Fbadge%2F62d013ea0852fe0a2df74438%2Fself-healing.json&amp;style=for-the-badge" style="max-width: 100%;"></a>
+    <a href="https://nx.dev/nx-cloud" rel="nofollow"><img src="https://camo.githubusercontent.com/222e1d3c4bada410fd61a348acacd255eb9082ada7a512a073db187458380e0b/68747470733a2f2f696d672e736869656c64732e696f2f656e64706f696e743f75726c3d687474707325334125324625324673746167696e672e6e782e6170702532466e782d636c6f75642532466261646765253246363264303133656130383532666530613264663734343338253246666c616b792d646574656374696f6e2e6a736f6e267374796c653d666f722d7468652d6261646765" alt="Flaky task retries" data-canonical-src="https://img.shields.io/endpoint?url=https%3A%2F%2Fstaging.nx.app%2Fnx-cloud%2Fbadge%2F62d013ea0852fe0a2df74438%2Fflaky-detection.json&amp;style=for-the-badge" style="max-width: 100%;"></a>
+  </p>
+ <br>
+<p><a href="https://nx.dev/docs" rel="nofollow"><strong>Docs</strong></a>  •  <a href="https://nx.dev/changelog" rel="nofollow"><strong>Changelog</strong></a>  •  <a href="https://nx.dev/blog" rel="nofollow"><strong>Blog</strong></a>  •  <a href="https://nx.dev/courses" rel="nofollow"><strong>Courses</strong></a>  •  <a href="https://youtube.com/@nxdevtools" rel="nofollow"><strong>YouTube</strong></a></p>
+<br>
+</div>
+<p>Nx is a monorepo solution for TypeScript and polyglot codebases. Built with Rust for performance, extensible via TypeScript. Caches what didn't change, runs only what's affected, and comes with an integrated CI solution. Start simple, scale as you grow.</p>
+<h2>Quick Start</h2>
+<p>Visit the <a href="https://nx.dev/docs/quickstart" rel="nofollow">Nx quickstart docs</a> to get started.</p>
+<h2>Why Nx?</h2>
+<ul>
+<li><strong>Incremental by design -</strong> Run <code class="notranslate">npx nx init</code> in any npm/pnpm/yarn workspace. Nx picks up your existing <code class="notranslate">package.json</code> scripts, caches their outputs, and runs only what's<br>
+affected. No changes to your setup required.</li>
+<li><strong>AI-native tooling -</strong> The Nx CLI is optimized for autonomous AI agents so they get the context they need and can operate just like a human. <a href="https://github.com/nrwl/nx-ai-agents-config">Learn more »</a></li>
+<li><strong>Polyglot plugin system -</strong> Optional plugins auto-discover tasks, configure cache inputs/outputs, and scaffold code based on your actual tooling. Works with Vite, Webpack, Jest, Vitest, ESLint, Gradle, Maven, .NET, Go, and <a href="https://nx.dev/technologies" rel="nofollow">more</a>.</li>
+<li><strong>Integrated CI solution -</strong> <a href="https://nx.dev/ci/intro/ci-with-nx" rel="nofollow">Connect Nx to your CI provider</a> (GitHub Actions, GitLab, Azure, etc.) to enable remote caching, task distribution across machines, affected-only runs, and automatic e2e test splitting. <a href="https://nx.dev/ci/intro/ci-with-nx" rel="nofollow">Learn more »</a></li>
+<li><strong>Self-healing CI -</strong> An AI agent on your CI pipeline that detects failures, analyzes root cause, proposes a fix, and verifies it automatically. Local agents connect to CI via MCP to autonomously detect and fix failures. <a href="https://nx.dev/ci/features/self-healing" rel="nofollow">Learn more »</a></li>
+</ul>
+<h2>Who uses Nx?</h2>
+<p>From startups to Fortune 500 companies. <a href="https://nx.dev/customers" rel="nofollow">See our Nx success stories »</a></p>
+<h2>Want to help?</h2>
+<p>If you want to file a bug or submit a PR, read up on our <a href="https://github.com/nrwl/nx/blob/master/CONTRIBUTING.md">guidelines for contributing</a>.</p>
+<h2>Core Team</h2>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Victor Savkin</th>
+<th>Jason Jean</th>
+<th>Benjamin Cabanes</th>
+<th>Jack Hsu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars1.githubusercontent.com/u/35996?s=160"><img src="https://avatars1.githubusercontent.com/u/35996?s=160" alt="Victor Savkin" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars2.githubusercontent.com/u/8104246?s=160"><img src="https://avatars2.githubusercontent.com/u/8104246?s=160" alt="Jason Jean" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars2.githubusercontent.com/u/3447705?s=160"><img src="https://avatars2.githubusercontent.com/u/3447705?s=160" alt="Benjamin Cabanes" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars0.githubusercontent.com/u/53559?s=160"><img src="https://avatars0.githubusercontent.com/u/53559?s=160" alt="Jack Hsu" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/vsavkin">vsavkin</a></td>
+<td><a href="https://github.com/FrozenPandaz">FrozenPandaz</a></td>
+<td><a href="https://github.com/bcabanes">bcabanes</a></td>
+<td><a href="https://github.com/jaysoo">jaysoo</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>James Henry</th>
+<th>Jon Cammisuli</th>
+<th>Max Kless</th>
+<th>Juri Strumpflohner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars.githubusercontent.com/u/900523?s=160&amp;v=4"><img src="https://avatars.githubusercontent.com/u/900523?s=160&amp;v=4" alt="James Henry" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars2.githubusercontent.com/u/4332460?s=160"><img src="https://avatars2.githubusercontent.com/u/4332460?s=160" alt="Jon Cammisuli" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars.githubusercontent.com/u/34165455?s=160"><img src="https://avatars.githubusercontent.com/u/34165455?s=160" alt="Max Kless" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars1.githubusercontent.com/u/542458?s=160"><img src="https://avatars1.githubusercontent.com/u/542458?s=160" alt="Juri Strumpflohner" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/JamesHenry">JamesHenry</a></td>
+<td><a href="https://github.com/cammisuli">cammisuli</a></td>
+<td><a href="https://github.com/MaxKless">MaxKless</a></td>
+<td><a href="https://github.com/juristr">juristr</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Caleb Ukle</th>
+<th>Steven Nance</th>
+<th>Miroslav Jonaš</th>
+<th>Leosvel Pérez Espinosa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars.githubusercontent.com/u/23272162?s=160"><img src="https://avatars.githubusercontent.com/u/23272162?s=160" alt="Caleb Ukle" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars.githubusercontent.com/u/1036428?s=160"><img src="https://avatars.githubusercontent.com/u/1036428?s=160" alt="Steven Nance" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars.githubusercontent.com/u/881612?s=160"><img src="https://avatars.githubusercontent.com/u/881612?s=160" alt="Miroslav Jonaš" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars.githubusercontent.com/u/12051310?s=160"><img src="https://avatars.githubusercontent.com/u/12051310?s=160" alt="Leosvel Pérez Espinosa" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/barbados-clemens">barbados-clemens</a></td>
+<td><a href="https://github.com/llwt">llwt</a></td>
+<td><a href="https://github.com/meeroslav">meeroslav</a></td>
+<td><a href="https://github.com/leosvelperez">leosvelperez</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Zachary DeRose</th>
+<th>Craigory Coppola</th>
+<th>Chau Tran</th>
+<th>Nicole Oliver</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars.githubusercontent.com/u/3788405?s=160"><img src="https://avatars.githubusercontent.com/u/3788405?s=160" alt="Zachary DeRose" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars.githubusercontent.com/u/6933928?s=160"><img src="https://avatars.githubusercontent.com/u/6933928?s=160" alt="Craigory Coppola" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars.githubusercontent.com/u/25516557?s=160"><img src="https://avatars.githubusercontent.com/u/25516557?s=160" alt="Chau Tran" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars.githubusercontent.com/u/4440385?s=160"><img src="https://avatars.githubusercontent.com/u/4440385?s=160" alt="Nicole Oliver" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/ZackDeRose">ZackDeRose</a></td>
+<td><a href="https://github.com/AgentEnder">AgentEnder</a></td>
+<td><a href="https://github.com/nartc">nartc</a></td>
+<td><a href="https://github.com/nixallover">nixallover</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table>
+<markdown-accessiblity-table><table role="table">
+<thead>
+<tr>
+<th>Rares Matei</th>
+<th>Altan Stalker</th>
+<th>Josh VanAllen</th>
+<th>Louie Weng</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars.githubusercontent.com/u/5975076?s=160"><img src="https://avatars.githubusercontent.com/u/5975076?s=160" alt="Rares Matei" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars.githubusercontent.com/u/6324206?s=160"><img src="https://avatars.githubusercontent.com/u/6324206?s=160" alt="Altan Stalker" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars.githubusercontent.com/u/5290334?s=160"><img src="https://avatars.githubusercontent.com/u/5290334?s=160" alt="Josh VanAllen" style="max-width: 100%;"></a></td>
+<td><a target="_blank" rel="noopener noreferrer nofollow" href="https://avatars.githubusercontent.com/u/56288712?s=160"><img src="https://avatars.githubusercontent.com/u/56288712?s=160" alt="Louie Weng" style="max-width: 100%;"></a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/rarmatei">rarmatei</a></td>
+<td><a href="https://github.com/StalkAltan">StalkAltan</a></td>
+<td><a href="https://github.com/joshvanallen">joshvanallen</a></td>
+<td><a href="https://github.com/lourw">lourw</a></td>
+</tr>
+</tbody>
+</table></markdown-accessiblity-table></article>
+<footer><a href="https://github.com/ZiadtahaM/nx">View on GitHub</a></footer>
+</main></body></html>
